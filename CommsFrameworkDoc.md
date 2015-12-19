@@ -1,5 +1,3 @@
-# CommsFramework Documentation
-
 ## Overview
 
 Placeholder text here
