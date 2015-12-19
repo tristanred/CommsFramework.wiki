@@ -1,6 +1,6 @@
 CLASS **DrawObject**: Abstract
 
-This class is the basic drawable element of the game. This class contains all the properties needed for a 2D object to be drawn on screen.
+This class is the basic drawable element of the game. This class contains all the properties needed for a 2D object to be drawn on screen. It has properties for positioning, visibility, z-axis and height/width.
 
 The DrawObject can have an Ident to be able to tell it from other objects.
 
