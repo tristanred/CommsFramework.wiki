@@ -4,4 +4,4 @@ To get a general overview of the project start by reading the [README](https://g
 
 * [CommsFramework Documentation](CommsFrameworkDoc)
 
-* Games
+* [Games](GamesList)
