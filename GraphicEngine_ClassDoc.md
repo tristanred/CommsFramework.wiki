@@ -1,6 +1,6 @@
 CLASS **DrawObject**: Abstract
 
-This class is the basic drawable element of the game. This class contains all the properties needed for a 2D object to be drawn on screen. It has properties for positioning, visibility, z-axis and height/width.
+This class is the basic drawable element of the game. This class contains properties needed for a 2D object to be represented (not drawn,  on screen. It has properties for positioning, visibility, z-axis and height/width.
 
 The DrawObject can have an Ident to be able to tell it from other objects.
 
@@ -15,3 +15,19 @@ To be noted, the offset is NOT considered when doing a GetPos(). To get the tota
 The offset is typically used by a GameActor to bind the movements of the sprite to the movement of the owning actor.
 
 CLASS **BaseSprite** -> *DrawObject* : Abstract
+
+The BaseSprite is the class used to represent graphical 2D sprites. They can have a frame by frame animation and detect collisions with other sprites. The BaseSprite is an extension of the DrawObject in the sense that the BaseSprite can have it's own logic and the DrawObject is just raw properties.
+
+**Texture System**
+
+A sprite contains a texture and can play an animation by switching it every frame. Currently, the sprite does not have support for animations because I'm reworking the animation system. 
+
+CLASS **BaseTexture** : Abstract
+
+BaseTexture is a simple class, you can load an image into a texture and then set the texture on a Sprite. The texture can also be loaded from memory ( will need to be reworked to handle the formats ).
+
+A texture can be created blank, that is without loading a color. You can choose to set it to a full solid color to create a single color texture used to be able to display sprites using color blocks. To do this the texture needs to be initialized with a size and then call SetSolidColor(int32).
+
+CLASS **BaseText** -> *DrawObject* : Abstract
+
+BaseText is the class used to show text on screen.
